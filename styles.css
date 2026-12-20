@@ -8,3 +8,9 @@ a {
     font-size: 20px;
     font-style: italic;
 }
+
+a.animation {
+    color: #ffffff;
+    font-size: auto;
+    font-style: italic;
+}

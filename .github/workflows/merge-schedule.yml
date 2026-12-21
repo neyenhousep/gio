@@ -3,7 +3,7 @@ on:
   pull_request:
     types: [opened, edited, synchronize]
   schedule:
-    - cron: '0 * * * *' # hourly check; only acts on PRs containing /schedule
+    - cron: '*/30 * * * *'
 
 jobs:
   merge_schedule:

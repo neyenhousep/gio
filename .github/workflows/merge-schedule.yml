@@ -18,4 +18,4 @@ jobs:
           time_zone: 'America/New_York'
           require_statuses_success: 'true'
         env:
-          GITHUB_TOKEN: ${{ secrets.MERGE_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
